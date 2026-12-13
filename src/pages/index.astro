@@ -93,8 +93,8 @@ const PLANS = [
 ];
 
 const DOCS = [
-  { title: "Quickstart", copy: "First API call in five minutes: auth, your first query, and pagination.", href: "/docs/#quickstart", tag: "guide" },
-  { title: "API Reference", copy: "Every endpoint, parameter, and error code, generated from the live schema.", href: "/docs/#reference", tag: "reference" },
+  { title: "Quickstart", copy: "Walk through authentication, a sample query and pagination.", href: "/docs/#quickstart", tag: "guide" },
+  { title: "API Reference", copy: "Review the example endpoints, parameters and response formats.", href: "/docs/#reference", tag: "reference" },
   { title: "Dataset Catalog", copy: "Browse datasets with coverage maps, update cadence, and sample rows.", href: "/docs/#datasets", tag: "catalog" },
   { title: "SDKs", copy: "Discuss SDK integration options and supported versions.", href: "/docs/#sdks", tag: "libraries" },
 ];
@@ -119,19 +119,18 @@ const TABS = [
         <p class="notice reveal">Early access · endpoints may change before general availability</p>
         <p class="eyebrow reveal">AirDB Cloud · Data platform for the physical economy</p>
         <h1 class="reveal">
-          Field-level data,<br />
-          <span class="ital">enterprise-grade</span> decisions.
+          Data APIs<br />
+          for <span class="ital">agriculture.</span>
         </h1>
         <p class="lede reveal">
-          Cloud database tools, curated industry datasets, and agriculture analytics,
-          delivered as clean APIs your team can ship on. From soil to shelf: one data layer.
+          Explore crop prices, weather and yield data alongside cloud database tools. Review an example request, then ask about coverage for your region.
         </p>
         <div class="hero-actions reveal">
           <a class="btn btn-solid" href="/get-access/">Discuss API access</a>
-          <a class="btn btn-ghost" href="/docs/">Read the docs</a>
+          <a class="btn btn-ghost" href="/docs/">Review API examples</a>
         </div>
         <p class="hero-note reveal">
-          Free tier · No credit card · <span class="mono">api.airdb.io</span>
+          Access is confirmed by email. This site does not issue API keys.
         </p>
       </div>
 
@@ -256,15 +255,15 @@ frame[<span class="t-str">"price"</span>].rolling(<span class="t-num">7</span>).
     <div class="shell">
       <header class="section-head">
         <p class="eyebrow">Pricing</p>
-        <h2>Start free. <span class="ital">Scale on usage.</span></h2>
+        <h2>Compare <span class="ital">early access plans.</span></h2>
         <p class="section-lede">
-          Transparent, usage-based pricing in USD. Annual billing saves two months.
+          Prices are in USD. Ask us to confirm dataset availability and terms for your use case.
         </p>
       </header>
       <div class="plan-grid">
         {PLANS.map((p) => (
           <article class:list={["plan", p.featured && "plan-featured"]}>
-            {p.featured && <span class="plan-flag">Most popular</span>}
+            {p.featured && <span class="plan-flag">Team plan</span>}
             <h3>{p.name}</h3>
             <p class="plan-price">
               <strong>{p.price}</strong>
